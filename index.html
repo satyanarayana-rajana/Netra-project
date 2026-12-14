@@ -66,6 +66,38 @@
             </article> 
         </section>
         <!-- more sections are added here in later parts --> 
+        <section id="dashboard" class="section-heading">
+  <div>
+    <h2>Fleet Overview</h2>
+    <p>Monitor all campus rover activities.</p>
+  </div>
+  <span class="live-tag">● LIVE MONITORING</span>
+</section>
+<section class="panel" id="fleet">
+  <div class="panel-title">
+    <div>
+      <h2>Fleet Management</h2>
+      <p>Campus rover information</p>
+    </div>
+    <!-- Search by rover ID or zone -->
+    <input type="search" id="rover-search"
+      placeholder="Search rover or zone...">
+</div>
+<div class="table-container">
+  <table>
+    <thead><tr>
+      <th>Rover ID</th>
+      <th>Zone</th>
+      <th>Status</th>
+      <th>Battery</th>
+      <th>Temperature</th>
+      <th>Sonar Distance</th>
+      <th>Speed</th>
+    </tr></thead>
+    <tbody id="fleet-body"></tbody>
+  </table>
+</div>
+
     </main>
     
     <script src="script.js">  </script>
